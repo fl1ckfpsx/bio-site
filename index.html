@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fl1ckfpz Profile</title>
+<style>
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    overflow: hidden;
+  }
+
+  /* Background Video */
+  video.bg-video {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+    opacity: 0.85;
+  }
+
+  /* Profile 1 */
+  .pfp1 {
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 3px solid white;
+    margin-bottom: 25px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.5);
+  }
+
+  .pfp1 img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  /* Info Box */
+  .info-box {
+    background: rgba(60, 60, 60, 0.65);
+    border-radius: 15px;
+    padding: 20px 40px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 35px;
+    backdrop-filter: blur(4px);
+  }
+
+  .pfp2 {
+    width: 65px;
+    height: 65px;
+    border-radius: 50%;
+    overflow: hidden;
+    flex-shrink: 0;
+    border: 2px solid white;
+  }
+
+  .pfp2 img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .text {
+    display: flex;
+    flex-direction: column;
+    max-width: 400px;
+  }
+
+  .username {
+    font-size: 20px;
+    font-weight: bold;
+  }
+
+  .quote {
+    font-size: 14px;
+    opacity: 0.85;
+    line-height: 1.4;
+  }
+
+  /* Icons Row */
+  .icons {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+  }
+
+  .icon {
+    width: 65px;
+    height: 65px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 2px solid white;
+    transition: transform 0.3s, box-shadow 0.3s;
+  }
+
+  .icon img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .icon:hover {
+    transform: scale(1.12);
+    box-shadow: 0 0 12px rgba(255,255,255,0.7);
+  }
+</style>
+</head>
+<body>
+
+  <!-- Background Video -->
+  <video class="bg-video" autoplay muted loop playsinline>
+    <source src="https://cdn.discordapp.com/attachments/1233881458104598613/1429238995963089048/Nature.mp4?ex=68fcaa4a&is=68fb58ca&hm=18c1a2749d452eb646161ea579362e5ba75a148ebfc9a721bd5cbef2a84a357c&" type="video/mp4">
+  </video>
+
+  <!-- Top Profile Picture -->
+  <div class="pfp1">
+    <img src="pfp1.jpg" >
+  </div>
+
+  <!-- Info Box -->
+  <div class="info-box">
+    <div class="pfp2">
+      <img src="pfp2.jpg" >
+    </div>
+    <div class="text">
+      <div class="username">Fl1ckfpz</div>
+      <div class="quote">
+        Discipline is doing what needs to be done, even if you don’t want to do it — especially when no one’s watching.
+      </div>
+    </div>
+  </div>
+
+  <!-- Icons -->
+  <div class="icons">
+    <a href="https://discord.com/bzQsEe4qM7" target="_blank" class="icon">
+      <img src="https://media.discordapp.net/attachments/1255692212717752513/1398716225009225908/Discord.png?ex=68fd067e&is=68fbb4fe&hm=ce9214999af850db0763a8447e38129c5fbf020c29e43d3363a94bfd51f5cea1&=&format=webp&quality=lossless" alt="Discord">
+    </a>
+    <a href="https://open.spotify.com/playlist/12ACXcZ4ccFxuX8tl3crM0?si=6fMKL9O_SYGFVshJ4gEmGA&pi=yUdw45opSiCf6" target="_blank" class="icon">
+      <img src="https://media.discordapp.net/attachments/1255692212717752513/1398716225609007256/Spotify.png?ex=68fd067f&is=68fbb4ff&hm=ed5a461bd76b282a804e4174ca4a80809001f1b955c5ced7891c9778aedf2900&=&format=webp&quality=lossless" alt="Spotify">
+    </a>
+    <a href="https://youtube.com/@flickeditsz" target="_blank" class="icon">
+      <img src="https://cdn.discordapp.com/attachments/1255692212717752513/1345368453858463766/4a0dd7d4a02622868c100f7bab991603.jpg?ex=68fcbf03&is=68fb6d83&hm=bbc6f57b4375fcf9e6a03a682d10f893b3efde5d211a9ca1929a329e3f978b42&" alt="YouTube">
+    </a>
+    <a href="https://linktr.ee/fl1ckfps" target="_blank" class="icon">
+      <img src="https://cdn.discordapp.com/attachments/1255692212717752513/1376555954187010129/TikTok.png?ex=68fcd3a2&is=68fb8222&hm=a015dc1bd5fa72525efa8caec87ae6adf68180fdc445a3fe982e42bd11de9305&" alt="Linktree">
+    </a>
+  </div>
+
+</body>
+</html>
+
